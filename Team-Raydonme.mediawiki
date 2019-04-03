@@ -176,7 +176,7 @@ public class ReshenieUravnenia
 # Ахмадуллин Алмаз Алфитович [mailto:almaz-fuz@yandex.ru]
 # Епифанова Виктория  [mailto:vikushaepi@gmail.com]
 # Орлов Денис Андреевич [mailto:orlov.d-1997@mail.ru]
-# Максимова Анастасия  [mailto:maximovanastyaaa@mail.ru]
+# Максимова Анастасия Сергеевна [mailto:maximovanastyaaa@mail.ru]
 # Сагитова Аделина [mailto:tipaemail]
 
 ----
