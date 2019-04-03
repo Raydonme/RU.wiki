@@ -1,6 +1,6 @@
 **Wiki**
 
-[Home page](https://github.com/Raydonme/RU/wiki/Home-page)
+[Home Page](https://github.com/Raydonme/RU/wiki/Home-page)
 
 **Возможности Github**
 
