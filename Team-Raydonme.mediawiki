@@ -175,7 +175,7 @@ public class ReshenieUravnenia
 =Авторы проекта=
 # Ахмадуллин Алмаз Алфитович [mailto:almaz-fuz@yandex.ru]
 # Епифанова Виктория Эдуардовна [mailto:vikushaepi@gmail.com]
-# Орлов Денис Андреевич [mailto:orlov.d-1997@mail.ru]
+# Орлов Денис Андреевич avtomat [mailto:orlov.d-1997@mail.ru]
 # Максимова Анастасия Сергеевна [mailto:maximovanastyaaa@mail.ru]
 # Сагитова Аделина Альбертовна [mailto:adachka97@mail.ru]
 
